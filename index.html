@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareLink Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1> CareLink Support</h1>
+            <p>Healthcare & Volunteer Portal</p>
+        </header>
+
+        <form id="volunteerForm">
+            
+            <label>Select Form Type:</label>
+            <select id="formType" style="width: 100%; padding: 10px; margin-bottom: 15px;">
+                <option value="volunteer">Volunteer Registration</option>
+                <option value="patient">Patient Support Request</option>
+                <option value="contact">General Contact</option>
+            </select>
+
+            <label>Full Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="email" placeholder="email@example.com" required>
+
+            <label>Message / Medical Bio:</label>
+            <textarea id="bio" rows="5" placeholder="Describe your issue OR your medical experience..." required></textarea>
+
+            <div id="ai-box" class="hidden">
+                <p>AI Analysis:</p>
+                <div id="tags"></div>
+            </div>
+
+            <button type="submit">Submit Form</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
